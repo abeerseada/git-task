@@ -95,7 +95,18 @@ git commit -m "Fix security issue in login system"
 git checkout development
 git merge hotfix
 
+git branch -d hotfix
 ```
+---
+### 10. 
+```sh
+git checkout development
+git log development
+
+git rebase -i 971dd1eee^
+
+```
+
 ---
 Task 2:
 
