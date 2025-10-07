@@ -83,6 +83,7 @@ git merge release
 
 git branch -d release
 ```
+<<<<<<< HEAD
 ---
 ### 9. 
 ```sh
@@ -97,6 +98,8 @@ git merge hotfix
 
 git branch -d hotfix/security-fix
 ```
+=======
+>>>>>>> 4f3910b (readme modified #4)
 ---
 Task 2:
 
