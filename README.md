@@ -48,3 +48,75 @@ git branch -d login-feature
 ```
 ---
 ### Step 5: Release Feature
+```sh
+git checkout -b release
+```
+---
+### 7. 
+```sh
+git checkout login-feature
+
+echo "Case 1" >> f1
+git add f1
+git commit -m "Add Case 1 in f1"
+
+echo "Case 2" >> f1
+git add f1
+git commit -m "Add Case 2 in f1"
+
+echo "Case 3" >> f1
+git add f1
+git commit -m "Add Case 3 in f1"
+```
+---
+Task 2:
+
+You are working on a new feature but need to switch branches to fix a bug. You haven't committed your changes yet and don't want to lose them.
+
+Task Steps
+
+### 1. Explain what git stash does and when it is useful.  
+```
+git stash saves your unfinished changes so you can do something else, like switch branches, without losing your work.
+``` 
+
+### 2. Use git stash to temporarily save uncommitted changes.
+```sh
+git stash
+```
+
+### 3. List and describe the stashed changes.
+```sh
+git stash list
+git stash show stash@{0}
+```
+
+### 4. Restore stashed changes using the appropriate command.
+```sh
+git stash show stash@{0}
+```
+
+### 5. Apply and remove a specific stash.
+```sh
+git stash apply
+```
+
+### 6. Drop or clear all stashes from the stash list.
+```sh
+git stash pop
+```
+### 7. What happens when you use git stash pop vs git stash apply?
+- `git stash apply`: restores the stash but keep it in the list.  
+- `git stash pop`: restores the stash and remove it from the list.  
+
+### 8. What is the purpose of git stash save "message"?
+add a description to your stash.  
+
+### 9. How can you stash changes for specific files instead of the entire working directory?
+```sh
+git stash push f1 f2 f3 
+```
+### 10. How can you check which files were affected in a particular stash?
+```sh
+git stash show stash@{0}
+```
