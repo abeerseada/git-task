@@ -68,6 +68,21 @@ echo "Case 3" >> f1
 git add f1
 git commit -m "Add Case 3 in f1"
 ```
+### 8. 
+```sh
+git checkout release 
+git log login-feature
+
+git cherry-pick 121a8af117 03f713465
+
+git checkout main
+git merge release
+
+git checkout development
+git merge release
+
+git branch -d release
+```
 ---
 Task 2:
 
