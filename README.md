@@ -38,3 +38,11 @@ git merge login-feature
 ```
 ![Description](https://github.com/abeerseada/git-task1/photos/1.png)
 ![Description](https://github.com/abeerseada/git-task1/photos/2.png)
+
+---
+### Step 4: Merge Feature
+```sh
+#Delete the feature branch after merging
+git branch -d login-feature 
+# Deleted branch login-feature (was d8b6ca6).
+```
