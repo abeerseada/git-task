@@ -36,8 +36,8 @@ git commit -m "conflict problem"
 git checkout development
 git merge login-feature 
 ```
-![Description](https://github.com/abeerseada/git-task1/photos/1.png)
-![Description](https://github.com/abeerseada/git-task1/photos/2.png)
+![Description](photos/1.png)
+![Description](photos/2.png)
 
 ---
 ### Step 4: Merge Feature
@@ -46,3 +46,5 @@ git merge login-feature
 git branch -d login-feature 
 # Deleted branch login-feature (was d8b6ca6).
 ```
+---
+### Step 5: Release Feature
