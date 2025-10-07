@@ -84,6 +84,20 @@ git merge release
 git branch -d release
 ```
 ---
+### 9. 
+```sh
+git checkout main
+git checkout -b hotfix
+
+git add f1
+git commit -m "Fix security issue in login system"
+
+git checkout development
+git merge hotfix
+
+git branch -d hotfix/security-fix
+```
+---
 Task 2:
 
 You are working on a new feature but need to switch branches to fix a bug. You haven't committed your changes yet and don't want to lose them.
