@@ -101,19 +101,15 @@ git branch -d hotfix/security-fix
 =======
 >>>>>>> 4f3910b (readme modified #4)
 ---
-### 9. 
+### 10. 
 ```sh
-git checkout main
-git checkout -b hotfix
-
-git add f1
-git commit -m "Fix security issue in login system"
-
 git checkout development
-git merge hotfix
+git log development
 
-git branch -d hotfix/security-fix
+git rebase -i 971dd1eee^
+
 ```
+
 ---
 Task 2:
 
