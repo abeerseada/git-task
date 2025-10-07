@@ -83,7 +83,6 @@ git merge release
 
 git branch -d release
 ```
-<<<<<<< HEAD
 ---
 ### 9. 
 ```sh
@@ -96,20 +95,7 @@ git commit -m "Fix security issue in login system"
 git checkout development
 git merge hotfix
 
-git branch -d hotfix/security-fix
 ```
-=======
->>>>>>> 4f3910b (readme modified #4)
----
-### 10. 
-```sh
-git checkout development
-git log development
-
-git rebase -i 971dd1eee^
-
-```
-
 ---
 Task 2:
 
